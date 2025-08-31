@@ -13,7 +13,6 @@
 
 ## Diagrama dos Casos de Uso
 
-![Diagrama de Casos de Uso]
 ![diagrama1](https://github.com/user-attachments/assets/ab37f190-f2bc-4180-b6fc-b288a4c7415d)
 
 
