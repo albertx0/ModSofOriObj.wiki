@@ -1,1 +1,1 @@
-Oi
+<img width="200" height="200" alt="Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-09-01-230446" src="https://github.com/user-attachments/assets/6fde812a-4bea-4bba-80d3-97a4f69fcc9c" />
