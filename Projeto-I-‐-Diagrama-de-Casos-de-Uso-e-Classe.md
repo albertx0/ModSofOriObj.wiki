@@ -102,3 +102,5 @@
 
 
 ##  Diagrama de Classe
+<img width="3840" height="1838" alt="Diagrama de Classe Branco" src="https://github.com/user-attachments/assets/089409b7-abed-412d-890f-f67e7abdc1ae" />
+
