@@ -98,3 +98,7 @@
 #### Fluxo Alternativo:
 * **A1 - Resultados Parciais:** O administrador pode visualizar resultados parciais à medida que as UEvs enviam seus dados.
 * **A2 - Exportar relatório:** O sistema permite exportar os relatórios em formatos como PDF ou planilhas.
+
+
+
+##  Diagrama de Classe
