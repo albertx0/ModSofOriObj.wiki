@@ -102,5 +102,6 @@
 
 
 ##  Diagrama de Classe
-<alt="Diagrama de Classe Branco" src="https://github.com/user-attachments/assets/089409b7-abed-412d-890f-f67e7abdc1ae" />
+![diagrama2](https://github.com/user-attachments/assets/71bc8d53-fe67-4c18-b025-abd51023f6f8)
+
 
