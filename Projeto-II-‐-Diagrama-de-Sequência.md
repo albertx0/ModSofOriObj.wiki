@@ -1,4 +1,4 @@
-# 4. Diagramas de Sequência
+# Diagramas de Sequência
 
 Estes diagramas mostram a interação dinâmica entre os objetos para realizar as funcionalidades descritas nos casos de uso.
 
